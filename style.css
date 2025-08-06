@@ -1,0 +1,52 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #fff;
+}
+
+.hero {
+  position: relative;
+  background-image: url("./images/minh-hoa-2.png"); /* hoặc thay bằng link ảnh thật */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 400px;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  width: 100%;
+}
+
+.overlay h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.overlay .breadcrumb {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.overlay .desc {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.course-desc {
+  padding: 30px 40px;
+}
+
+.course-desc h2 {
+  color: #00aa55;
+}
+
+.course-desc p {
+  color: #333;
+  font-size: 16px;
+}
